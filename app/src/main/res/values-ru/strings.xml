@@ -2167,7 +2167,7 @@
     <string name="gesture_action_quick_share">Быстрая отправка</string>
     <string name="gesture_action_quick_share_desc">Открыть быструю отправку для приёма файлов (содержимое не отправляется)</string>
     <string name="gesture_action_quick_share_unavailable">Не найдено приложение быстрой отправки или обмена поблизости</string>
-    <string name="gesture_action_select_to_speak">Select to Speak</string>
+    <string name="gesture_action_select_to_speak">Выборочное озвучивание</string>
     <string name="gesture_action_select_to_speak_desc">Показать или скрыть элементы управления Select to Speak (требуется включить службу специальных возможностей Select to Speak)</string>
     <string name="gesture_action_select_to_speak_unavailable">Select to Speak не найден. Установите Android Accessibility Suite, чтобы использовать это действие.</string>
     <string name="pay_qr_app_wechat">WeChat</string>
@@ -2601,7 +2601,7 @@
     <string name="previous_app_blacklist_empty">Нет пропускаемых приложений</string>
     <string name="previous_app_blacklist_remove">Удалить</string>
     <string name="app_package_uninstalled">Приложение удалено</string>
-    <string name="excluded_apps_entry_desc">Скрывать триггеры, угловое колесо, плавающий шарик или Dock в выбранных приложениях</string>
+    <string name="excluded_apps_entry_desc">Скрывать триггеры, угловое колесо, плавающий шарик или панель Dock в выбранных приложениях</string>
     <string name="excluded_apps_entry_count">Отключённых приложений: %1$d</string>
     <string name="excluded_apps_section_excluded">Отключённые</string>
     <string name="excluded_apps_section_add">Добавить приложение</string>
@@ -7160,7 +7160,7 @@ RAM</string>
     <string name="dock_pinned_item_enabled">Вкл</string>
     <string name="dock_pinned_item_disabled">Выкл</string>
     <string name="dock_drag_handle">Перетащите для сортировки</string>
-    <string name="dock_title">Dock</string>
+    <string name="dock_title">Панель Dock</string>
     <string name="dock_subtitle">Плавающая панель с закреплёнными действиями и недавними приложениями</string>
     <string name="dock_enabled_title">Включено</string>
     <string name="dock_disabled_title">Отключено</string>
@@ -7241,7 +7241,7 @@ RAM</string>
     <string name="link_edit_clipboard_var_text">Найденный текст</string>
     <string name="link_edit_clipboard_var_date">Дата</string>
     <string name="link_edit_clipboard_var_time">Время</string>
-    <string name="gesture_action_circle_to_search">Circle to Search</string>
+    <string name="gesture_action_circle_to_search">Обвести и найти</string>
     <string name="gesture_action_circle_to_search_desc">Запускает Circle to Search от Google через совместимый с MiCTS путь LSPosed. Требуются приложение Google и включённый модуль.</string>
     <string name="gesture_action_require_circle_to_search">Требуются приложение Google и модуль XGesture LSPosed со всеми нужными областями.</string>
     <string name="circle_to_search_trigger_failed">Не удалось запустить Circle to Search</string>
@@ -7312,10 +7312,10 @@ RAM</string>
     <string name="float_ball_pick_text_source_pref_auto">Auto (original rule: pick the more complete text)</string>
     <string name="float_ball_pick_text_source_pref_ocr">OCR first</string>
     <string name="float_ball_pick_text_source_pref_title">Text source preference</string>
-    <string name="gesture_action_toggle_dock_enabled">Dock master switch</string>
-    <string name="gesture_action_toggle_dock_enabled_desc">Enable or disable the Dock (same as the settings master switch); does not collapse or expand it.</string>
-    <string name="hide_shortcut_badge_summary">Show the lightning badge on shortcut icons</string>
-    <string name="hide_shortcut_badge_title">Shortcut badges</string>
+    <string name="gesture_action_toggle_dock_enabled">Включение панели Dock</string>
+    <string name="gesture_action_toggle_dock_enabled_desc">Включить или отключить панель Dock, как в настройках. Не сворачивает и не разворачивает её.</string>
+    <string name="hide_shortcut_badge_summary">Показывать молнию на значках ярлыков</string>
+    <string name="hide_shortcut_badge_title">Значки ярлыков</string>
     <string name="image_search_engine_icon_title">Icon</string>
     <string name="search_panel_history_delete">Delete this history entry</string>
     <string name="toggle_state_feedback_off">%1$s: Off</string>
@@ -7352,10 +7352,10 @@ RAM</string>
 <string name="custom_widget_component_default_panel_name">Default panel</string>
     <string name="expand_panel_bottom_margin_title">Bottom margin</string>
     <string name="expand_panel_bottom_margin_summary">%1$d dp from bottom</string>
-    <string name="show_toggle_state_dots_title">Toggle state badge</string>
-    <string name="show_toggle_state_dots_desc">Show a status dot on supported toggle icons</string>
-    <string name="show_toggle_state_toast_title">Toggle state toast</string>
-    <string name="show_toggle_state_toast_desc">Show a status toast after toggle actions</string>
+    <string name="show_toggle_state_dots_title">Индикатор состояния</string>
+    <string name="show_toggle_state_dots_desc">Показывать точку состояния на поддерживаемых переключателях</string>
+    <string name="show_toggle_state_toast_title">Уведомление о состоянии</string>
+    <string name="show_toggle_state_toast_desc">Показывать уведомление после переключения</string>
     <string name="theme_color_spec_2026">Material 3 (2026)</string>
     <string name="theme_palette_style_cmf">CMF</string>
     <string name="theme_seed_color_red">Красный</string>

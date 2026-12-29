@@ -9,6 +9,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.slideindex.app.R
 import com.slideindex.app.di.OverlayDependencyAccess
 import com.slideindex.app.gesture.ActionExecutor
 import com.slideindex.app.gesture.GestureAction
@@ -72,10 +73,11 @@ fun NavEntryBuilder.quickWheelNavEntries(ctx: MainNavContext) {
                             ?: gestureActionLabelText(context, action)
                     },
                 )
+                val localizedWheel = wheel.copy(name = "${context.getString(R.string.quick_wheel_label_fallback)} ${wheels.size + 1}")
                 // 先落盘（配置页 / 容器编辑页都按 id 取它），但记成"待保存"：
                 // 没保存就退出配置页时会被回收掉。
                 provisionalNewWheelId = wheel.id
-                viewModel.setQuickWheels(wheels + wheel)
+                viewModel.setQuickWheels(wheels + localizedWheel)
                 ctx.navigate(AppNavKey.QuickWheelConfig(wheel.id))
             },
             onOpenWheel = { wheelId ->

@@ -75,6 +75,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
@@ -2287,7 +2288,7 @@ private fun TodoSelectionBar(
         isLast = true,
         insidePadding = PaddingValues(horizontal = 12.dp, vertical = 12.dp),
         outerHorizontalPadding = 8.dp,
-        modifier = Modifier.padding(bottom = 28.dp),
+        modifier = Modifier.navigationBarsPadding().padding(bottom = 12.dp),
     ) {
         Column {
             Row(

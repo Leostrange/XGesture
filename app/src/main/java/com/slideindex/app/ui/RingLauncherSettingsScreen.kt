@@ -19,6 +19,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -276,11 +278,12 @@ fun RingLauncherSettingsScreen(
                                         onClick = { updateCurrentAxisSettings { it.copy(circleCount = count) } },
                                         label = {
                                             Text(
-                                                text = label,
+                                                text = "${index + 1} (${listOf(5, 13, 24, 38)[index]})",
+                                                maxLines = 1,
                                                 fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal,
                                             )
                                         },
-                                        modifier = Modifier.weight(1f),
+                                        modifier = Modifier.weight(1f).semantics { contentDescription = label },
                                     )
                                 }
                             }
